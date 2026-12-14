@@ -1,0 +1,10 @@
+spec_version: "0.1.0"
+name: neuralx-agent
+version: "1.0.0"
+description: "A structured machine-learning experiment planning and dataset-readiness assistant."
+tools:
+  - profile-dataset
+  - create-ml-experiment-plan
+  - validate-experiment-plan
+skills:
+  - reproducible-ml-workflow

@@ -1,0 +1,7 @@
+name: validate-experiment-plan
+description: Check experiment-plan completeness and report reproducibility warnings.
+input_schema:
+  type: object
+  required: [plan]
+  properties:
+    plan: {type: object}

@@ -1,0 +1,13 @@
+name: create-ml-experiment-plan
+description: Create an ML experiment checklist from a user-supplied objective and dataset metadata.
+input_schema:
+  type: object
+  required: [objective, task_type, dataset, candidate_models, metrics, split_strategy]
+  properties:
+    objective: {type: string}
+    task_type: {type: string}
+    dataset: {type: object}
+    candidate_models: {type: array}
+    metrics: {type: array}
+    split_strategy: {type: string}
+    random_seed: {type: integer}

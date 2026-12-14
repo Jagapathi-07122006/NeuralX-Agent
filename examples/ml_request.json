@@ -1,0 +1,15 @@
+{
+  "objective": "Predict equipment failure from sensor readings",
+  "task_type": "classification",
+  "dataset": {
+    "name": "example-sensor-dataset",
+    "row_count": 1200,
+    "features": ["temperature", "vibration", "pressure"],
+    "target": "failure",
+    "missing_value_summary": "Not measured in this example"
+  },
+  "candidate_models": ["Logistic Regression", "Random Forest"],
+  "metrics": ["F1", "Recall", "Precision"],
+  "split_strategy": "Stratified train/validation/test split",
+  "random_seed": 42
+}

@@ -1,0 +1,7 @@
+name: profile-dataset
+description: Validate and summarize user-supplied dataset metadata without reading raw data.
+input_schema:
+  type: object
+  required: [metadata]
+  properties:
+    metadata: {type: object}
